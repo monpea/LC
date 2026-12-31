@@ -194,7 +194,7 @@ h2{font-size:clamp(40px,6vw,76px)}
 .ways p{margin-top:8px;font:700 clamp(22px,2.4vw,34px)/1.4 var(--myeong);letter-spacing:-.04em;white-space:pre-line}
 .ways i{font:600 15px/1 var(--mono);letter-spacing:.2em;color:#777;font-style:normal;text-transform:uppercase}
 #tGoalOr{margin-top:clamp(22px,2.6vw,36px);font:300 clamp(17px,1.6vw,23px) var(--ham);color:#a5a5a1}
-#tGoalText{margin-top:clamp(28px,3vw,44px);font:700 clamp(21px,2.3vw,34px)/1.5 var(--myeong);letter-spacing:-.035em}
+#tGoalText{white-space:pre-line;margin-top:clamp(28px,3vw,44px);font:700 clamp(21px,2.3vw,34px)/1.5 var(--myeong);letter-spacing:-.035em}
 /* 끝: 계약서 */
 #p-main del{display:block;margin-top:8px;color:#979793;text-decoration:line-through;text-decoration-color:var(--blood);text-decoration-thickness:1px}
 .sign{position:relative;display:flex;align-items:flex-end;gap:clamp(6px,1.4vw,16px);height:66px;border-bottom:1px solid #8b877e;font:400 15px var(--ham);cursor:text}
@@ -636,7 +636,7 @@ const TEXT = {
       { lie:'월세 절반',              truth:'' },
       { lie:'집안일 면제 · 식사 무료', truth:'' },
       { lie:'친절한 룸메이트 3인',     truth:'마피아 보스 3인' },
-      { lie:'자유로운 출입',           truth:'사랑 안 해줬더니 혼자는 못 나간다' },
+      { lie:'자유로운 출입',           truth:'혼자 나가면 누군가 따라붙는다' },
       { lie:'보증금 없음',             truth:'대가는 당신의 사랑' },
     ],
   },
@@ -644,8 +644,8 @@ const TEXT = {
   briefTitle: '입주자 유의사항',
   brief: [
     { icon:'coin', title:'사랑이 돈인 도시', text:'받은 사랑만큼 통장에 돈이 들어온다.\n협박으로도, 연기로도 *한 푼도 벌 수 없다*.' },
-    { icon:'hats', title:'빈털터리 보스 셋', text:'사랑해 주던 이들을 잃었다.\n이권 다툼을 이어가며 돈을 다 썼고,\n조직을 굴리느라 *수중에 남는 돈은 전혀 없다*.' },
-    { icon:'lock', title:'잠긴 현관',       text:'열쇠는 세 개. 셋이 하나씩 나눠 가졌다.\n외출은 *자유*다.\n단, 혼자 나간다면 누군가 당신을 지켜볼 수도 있다.' },
+    { icon:'hats', title:'빈털터리 보스 셋', text:'사랑해 주던 이들은 떠났다.\n이권 다툼을 이어가며 돈을 다 썼고,\n조직을 굴리느라 *수중에 남는 돈은 전혀 없다*.' },
+    { icon:'lock', title:'잠긴 현관',       text:'열쇠는 세 개. 셋이 하나씩 나눠 가졌다.\n나갈 수는 있다.\n단, 혼자 나가면 *누군가 따라붙는다*.' },
     { icon:'watch', title:'오늘부터 밀착 케어', text:'당신의 목숨을 쥔 셋은 합의했다.\n누군가에게 1카로라도 들어오기 전까진,\n*당신을 감시하며 밀착케어*를 하기로.\n~그들은 사랑을 원하는 것이다. 협박하는 게 아니다. 아마도.~' },
   ],
   /* 정산: min~max 사이에서 누를 때마다 무작위 금액, sum은 고정 금액 */
@@ -672,7 +672,7 @@ const TEXT = {
   goal: '이 남자들의 눈을 돌릴 방법은 둘.',
   ways: ['진심으로 사랑하고\n*파산하거나*', '저들이 당신을\n*사랑하게 만들거나*'],
   goalOr:   '혹은 당신만의 길을 찾거나.',
-  goalText: '그러나 그들은 누군가를 *사랑해본 적이 없다*.',
+  goalText: '그러나 그들은 누군가를 *사랑해본 적이 없다*.\n그런데 어느 밤, 보스 한 명의 폰에 출금 알림이 뜬다.\n*먼저 사랑에 빠진 건 누구인가.*',
   last: '최고급 대우의 밀실 속,\n부엌 뒷문은 *아무도 보고 있지 않았다*.',
   lastSmall: '혹은, 이미 대비를 해둔 것일수도.',
   lease: '임대차계약서',
@@ -710,12 +710,12 @@ const TEXT = {
       ['잔고 이동', '본인이 원할 때만 가능. 협박과 강탈 불가'],
     ],
     tradeTitle: '사랑받지 못하면,\n벌어도 남지 않는다.',
-    tradeLead: '노동과 장사 수입은 생계에도 못 미친다. 사랑 없이는 살기 어렵다.\n직업은 돈벌이가 아닌, 권력과 성취감의 수단이 된 지 오래다.',
+    tradeLead: '사랑받지 못하면 노동과 장사 수입은 생계에도 못 미친다. 사랑 없이는 살기 어렵다.\n직업은 돈벌이가 아닌, 권력과 성취감의 수단이 된 지 오래다.',
     receipts: [
-      { who:'충분히 사랑받는 자', income:'1,000', fee:'0',    get:'1,000', note:'수입 전액 수령' },
-      { who:'사랑받지 못하는 자', income:'1,000', fee:'-900', get:'100',   note:'10%만 수령. 원가를 빼면 거의 안 남음', bad:true },
+      { who:'충분히 사랑받는 자', work:'4시간', income:'100', fee:'0',    get:'100', note:'임금 전액 수령' },
+      { who:'사랑받지 못하는 자', work:'12시간', income:'300', fee:'-270', get:'30',  note:'임금의 10%만 수령', bad:true },
     ],
-    receiptNote: '장사로 1,000카로를 번 날의 예시. 사랑 정산금에는 수수료 없음.',
+    receiptNote: '사랑받지 못하는 자의 장사는 원가를 뺀 순이익의 10%만 수령.\n사랑 정산금에는 수수료 없음.',
     price: [
       { name:'하루 최소 식비', sum:'30' },
       { name:'하루 생활비',    sum:'100' },
@@ -740,11 +740,11 @@ const TEXT = {
     mapNote: '장소를 누르면 설명으로 이동',
     /* map은 미니맵(1600×1200) 위의 위치 [가로, 세로] */
     places: [
-      { map:[640,520], img:'p_house',  name:'집',       tag:'세 보스와 당신의 셰어하우스', rows:['옆집과 벽을 맞댄 좁고 긴 3층 벽돌집. 계단은 삐걱대고, 벽은 얇고, 천장은 비가 샘', '외출은 자유. 동행 없이 외출할 땐 바스코가 동행', '이사는 거액의 위약금 탓에 불가'] },
+      { map:[640,520], img:'p_house',  name:'집',       tag:'세 보스와 당신의 셰어하우스', rows:['옆집과 벽을 맞댄 좁고 긴 3층 벽돌집. 계단은 삐걱대고, 벽은 얇고, 천장은 비가 샘', '나갈 수는 있음. 단, 혼자 나가면 바스코가 따라붙음', '이사는 거액의 위약금 탓에 불가'] },
       { map:[900,640], img:'p_bank',   name:'금융회사', tag:'사채조직 · 도메니코',         rows:['겉은 합법 대출회사', '빌려준 잔고를 다 갚을 때까지 채무자의 정산금 대부분을 이자로 가져감. 사채 빚은 별도'] },
       { map:[930,350], img:'p_club',   name:'재즈클럽', tag:'이아고',                      rows:['겉은 고급 클럽. 공연과 연기로 사랑받는 기분을 판매', '뒷문과 지하는 부하들이 상시 대기하는 밀주·밀수품 거래처. 밀수조직과 계약해 조달하고, 배달은 바스코 담당'] },
       { map:[330,335], img:'p_ruin',   name:'폐성당',   tag:'청부조직 · 살바토레',         rows:['도시 외곽에 버려져 인적 없는 곳. 외부에는 숨겨진 본거지', '의뢰 접수, 무기 보관, 조직 회의가 이뤄짐'] },
-      { map:[560,850], img:'p_duomo',  name:'성당',     tag:'정산 전 기도하는 곳',          rows:['정산을 앞두고 사람들로 붐비는 평범한 성당', '살바토레도 신자. 뒷자리에서 조용히 기도만 하고, 일은 하지 않음'] },
+      { map:[560,850], img:'p_duomo',  name:'성당',     tag:'총과 칼 아래서 신앙이 피어나는 곳',          rows:['정산을 앞두고 사람들로 붐비는 평범한 성당', '살바토레는 조용히 기도만 하고 감'] },
       { map:[1180,600], img:'p_harbor', name:'항구',     tag:'밀수조직 · 바스코의 일터',    rows:['쟁탈전에 관심 없는 중립 세력의 거점. 낯선 이를 경계함', '도시 안팎을 오가는 물류의 유일한 길. 모든 수입품이 경유'] },
     ],
   },
@@ -969,7 +969,7 @@ const HEART = (x, y, k, f) => `<path transform="translate(${x} ${y}) scale(${k})
 $('wScales').innerHTML = W.scales.map(s => { const d = s.tilt * 11, pan = (x, y, k, f, t) => `<path d="M${x} ${y} ${x - 24} ${y + 40}H${x + 24}Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M${x - 28} ${y + 40}H${x + 28}Q${x + 20} ${y + 54} ${x} ${y + 54}T${x - 28} ${y + 40}Z" fill="#a9a9a4"/>${HEART(x, y + 40 - 12 * k, k, f)}<text x="${x}" y="${y + 74}" text-anchor="middle" style="fill:${f}">${t}</text>`;
   const big = 1.25, small = .6, l = s.tilt < 0 ? big : s.tilt ? small : .9, r = s.tilt > 0 ? big : s.tilt ? small : .9;
   return `<article><svg viewBox="0 0 220 130" role="img" aria-label="${esc(s.when)}"><path d="M110 14V116M84 118H136" stroke="currentColor" stroke-width="4"/><path d="M42 ${28 - d}L178 ${28 + d}" stroke="currentColor" stroke-width="4"/><circle cx="110" cy="28" r="6" fill="currentColor"/>${pan(42, 28 - d, l, '#c8102e', '받은 사랑')}${pan(178, 28 + d, r, '#111111', '준 사랑')}</svg><p>${esc(s.when)}</p><h3>${esc(s.then)}</h3><small>${esc(s.text)}</small></article>`; }).join('');
-$('wReceipts').innerHTML = W.receipts.map(r => `<article class="${r.bad ? 'bad' : ''}"><h3>${esc(r.who)}</h3><dl><div><dt>장사 수입</dt><dd>${esc(r.income)}</dd></div><div class="fee"><dt>수수료</dt><dd>${esc(r.fee)}</dd></div><div class="get"><dt>실수령</dt><dd>${esc(r.get)}</dd></div></dl><p>${esc(r.note)}</p></article>`).join('');
+$('wReceipts').innerHTML = W.receipts.map(r => `<article class="${r.bad ? 'bad' : ''}"><h3>${esc(r.who)}</h3><dl><div><dt>노동 시간</dt><dd>${esc(r.work)}</dd></div><div><dt>하루 임금</dt><dd>${esc(r.income)}</dd></div><div class="fee"><dt>수수료</dt><dd>${esc(r.fee)}</dd></div><div class="get"><dt>실수령</dt><dd>${esc(r.get)}</dd></div></dl><p>${esc(r.note)}</p></article>`).join('');
 $('wPrice').innerHTML = W.price.map(p => `<li><span>${esc(p.name)}</span><b>${esc(p.sum)}</b></li>`).join('');
 $('wPaper').innerHTML = `<p class="mast">${esc(W.paper.name)}<i>${esc(W.paper.extra)}</i></p><h2>${esc(W.paper.head)}</h2><p class="deck">${esc(W.paper.sub)}</p><div class="cols">${W.past.map(p => `<section><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></section>`).join('')}</div>`;
 $('wNowRows').innerHTML = W.now.map(p => `<section><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></section>`).join('');
