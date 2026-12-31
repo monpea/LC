@@ -350,6 +350,7 @@ blockquote{margin:44px 0;padding:0;font:200 clamp(29px,3.6vw,50px)/1.35 var(--ha
 .scales svg{width:100%;max-width:230px;display:block;margin:0 auto 10px;color:var(--k)}.scales text{font:600 16px var(--plex);fill:var(--k)}
 .scales h3{font-size:clamp(25px,2.2vw,32px);font-weight:400;margin:2px 0 4px}.scales small{font-size:15px;color:#4c4c4a}
 .scales article:nth-child(1) h3{color:var(--blood)}
+#wMoneyLead{margin-top:14px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:36px 0 0}.steps article{border-top:3px solid var(--k);padding-top:14px}.steps p{margin:0}.steps h3{font-size:clamp(25px,2.2vw,32px);font-weight:400;margin:2px 0 4px}.steps small{display:block;font-size:15px;color:#4c4c4a}.steps article:nth-child(2){border-color:var(--blood)}.steps article:nth-child(2) h3{color:var(--blood)}
 .receipts{display:grid;grid-template-columns:repeat(2,minmax(0,430px));justify-content:center;gap:34px 60px;margin-top:64px}
 .receipts article{background:#e9e8e2;color:#111;padding:34px 30px 40px;rotate:-1.6deg;clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),96% 100%,92% calc(100% - 9px),88% 100%,84% calc(100% - 9px),80% 100%,76% calc(100% - 9px),72% 100%,68% calc(100% - 9px),64% 100%,60% calc(100% - 9px),56% 100%,52% calc(100% - 9px),48% 100%,44% calc(100% - 9px),40% 100%,36% calc(100% - 9px),32% 100%,28% calc(100% - 9px),24% 100%,20% calc(100% - 9px),16% 100%,12% calc(100% - 9px),8% 100%,4% calc(100% - 9px),0 100%)}
 .receipts .bad{rotate:1.8deg}
@@ -394,8 +395,16 @@ blockquote{margin:44px 0;padding:0;font:200 clamp(29px,3.6vw,50px)/1.35 var(--ha
 .spots ul,.traits ul,.dossier ul{list-style:none;margin:8px 0 0;padding:0}
 .spots li,.traits li,.dossier li{position:relative;padding:4px 0 4px 18px}
 .spots li::before,.traits li::before,.dossier li::before{content:"";position:absolute;left:0;top:17px;width:8px;height:1px;background:currentColor}
-@media(max-width:1000px){.wm{grid-template-columns:1fr}.phone{width:min(370px,100%);margin-inline:auto}.cols{grid-template-columns:1fr 1fr;gap:26px 0}.cols section:nth-child(3){padding-left:0;border:0}.cols section:nth-child(2){padding-right:0}.spots{grid-template-columns:1fr 1fr}}
-@media(max-width:700px){.wcity .wide,.receipts,.wnow>div,.spots{grid-template-columns:1fr}.receipts{gap:30px}.tags{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.cols section{padding:0;border:0}.scales{grid-template-columns:1fr;gap:34px}.wnow>div{gap:28px}.wsub,.facts dd,.spots li,.wnow p,.wcap{text-wrap:pretty}
+.spots .plan{grid-column:1/-1}.spots .plan h3{position:static;font-size:30px;margin:0 0 22px}
+.hs{border-bottom:6px solid #d9d8d2;padding-inline:26px;background:repeating-linear-gradient(0deg,#3a3937 0 2px,#0000 2px 18px),repeating-linear-gradient(90deg,#3a3937 0 2px,#1b1a1a 2px 26px)}
+.fl{display:grid;grid-template-columns:64px 1fr;background:#0b0b0c;border-inline:6px solid #d9d8d2;border-top:4px solid #d9d8d2}.fl>b{display:grid;place-items:center;font-weight:400;font-size:17px;color:#b9b8b2;border-right:1px solid #444}
+.fl>div{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;background:#6b6a66}.fl p{grid-column:span var(--c);margin:0;padding:22px 18px 24px;min-height:122px;background:#0b0b0c}
+.fl strong{display:block;font-weight:500;font-size:19px}.fl span{display:block;margin-top:4px;font-size:15px;color:#b9b8b2;text-wrap:pretty}
+.fl .me{background:var(--w);color:var(--k)}.fl .me strong{color:var(--blood)}.fl .me span{color:#3c3c3a}
+.fl.roof{margin-inline:-26px;padding-inline:26px;border:0;background:#050505}.roof>div{background:none;gap:0;align-items:end}.roof>b{border-color:#0000}.roof p{background:none}.roof p:last-child{border:solid #d9d8d2;border-width:6px 6px 0;background:#0b0b0c;margin-right:34px}.roof svg{display:block;width:min(330px,100%);margin-top:10px}.roof+.fl{border-top-width:10px}.roof+.fl{margin-inline:0}
+.base p{background:#1a0a0d}.base strong{color:#ff3b55}
+@media(max-width:1000px){.wm{display:flex;flex-direction:column;gap:0;align-items:stretch}.wm>div:last-child{display:contents}#wMoney{order:-2}#wMoneyLead{order:-1;margin:14px 0 44px;align-self:flex-start}.wm .phone{align-self:center;margin-bottom:28px}.phone{width:min(370px,100%);margin-inline:auto}.cols{grid-template-columns:1fr 1fr;gap:26px 0}.cols section:nth-child(3){padding-left:0;border:0}.cols section:nth-child(2){padding-right:0}.spots{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.wcity .wide,.receipts,.wnow>div,.spots{grid-template-columns:1fr}.receipts{gap:30px}.tags{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}.cols section{padding:0;border:0}.scales{grid-template-columns:1fr;gap:34px}.steps{grid-template-columns:1fr;gap:22px}.wnow>div{gap:28px}.wsub,.facts dd,.spots li,.wnow p,.wcap{text-wrap:pretty}
 .wsub{font-size:17px}.spots{gap:40px}.cmap{margin-inline:calc(var(--gut)*-1);aspect-ratio:1/1.02;border-inline:0}.cmap .lay{left:-13%;width:auto;height:100%}.cmap button{padding:5px 10px 6px;font-size:15px}.cmap b{right:16px;bottom:10px}.cmap small{left:14px;bottom:auto;top:12px;font-size:13px}.cmap::after{box-shadow:inset 0 0 40px 6px #050505}.facts div{grid-template-columns:6em 1fr;gap:10px}}
 /* 등장인물: 흥신소 인적 조사서 */
 #who{background:#0b0b0b linear-gradient(105deg,#0000 40%,#ffffff0d 40% 46%,#0000 46% 52%,#ffffff0d 52% 58%,#0000 58%)}
@@ -453,6 +462,7 @@ blockquote{margin:44px 0;padding:0;font:200 clamp(29px,3.6vw,50px)/1.35 var(--ha
 .cast button:hover img,.cast button:focus-visible img{filter:none;scale:1.03}
 @media(min-width:801px){.cast .iago img{object-position:calc(50% + 1.2vw) 0}.cast .salvatore img{object-position:calc(50% + 1.4vw) 0}.cast .vasco img{object-position:calc(50% + 2.5vw) 0}.cast{grid-template-columns:repeat(4,1fr)}.cast .vasco{grid-column:auto;margin:0 0 0 -3.4vw;clip-path:polygon(7.4vw 0,100% 0,100% 100%,0 100%)}}
 @media(max-width:800px){.cast button,.cast button:first-child{height:310px}.cast img{width:78%;margin-left:28%;object-position:50% 0}.cast .vasco{width:100%;margin:-15px 0 0;clip-path:polygon(0 32px,100% 0,100% 100%,0 100%)}.cast .vasco span{bottom:30px}}
+@media(max-width:700px){.spots article:first-child{order:-2}.spots .plan{order:-1}.hs{padding-inline:10px}.fl{grid-template-columns:42px 1fr;border-inline-width:4px}.fl>b{font-size:15px}.fl>div{gap:1px}.fl p{grid-column:span var(--m);padding:14px 12px 16px;min-height:0}.fl p[style*="--m:6"]:first-child{order:9}.fl strong{font-size:17px}.fl.roof{margin-inline:-10px}.fl.roof{padding-inline:4px}.roof p:last-child{margin-right:10px;border-width:4px 4px 0}}
 /* 음악 */
 #bgm{position:fixed;z-index:60;right:var(--gut);top:9px;min-height:42px;padding:0 14px 0 12px;display:flex;align-items:center;gap:9px;background:#050505d9;border:1px solid #555;color:var(--w);font:400 14px/1 var(--plex)}
 #bgm:hover{border-color:var(--w)}
@@ -555,7 +565,7 @@ input[type=range]{accent-color:var(--blood);width:100%;height:32px;margin:0}
     <div class="band wcity"><div class="wide"><p class="wlead" id="wLead"></p><dl class="facts" id="wCity"></dl></div></div>
     <div class="band wmoney"><div class="wide wm">
       <div class="phone" id="wPhone"></div>
-      <div><h2 id="wMoney"></h2><p class="wsub" id="wMoneyLead"></p><div class="scales" id="wScales"></div><dl class="facts" id="wNotes"></dl></div>
+      <div><h2 id="wMoney"></h2><p class="wsub" id="wMoneyLead"></p><div class="steps" id="wSteps"></div><div class="scales" id="wScales"></div><dl class="facts" id="wNotes"></dl></div>
     </div></div>
     <div class="band wtrade"><div class="wide">
       <div class="two"><h2 id="wTrade"></h2><p class="wsub" id="wTradeLead"></p></div>
@@ -686,11 +696,18 @@ const TEXT = {
       ['외부 개입', '없음. 정부도 군대도 손대지 않음'],
       ['시청·경찰', '마피아에 매수돼 무력함'],
     ],
-    moneyTitle: '화폐는 사랑,\n단위는 카로.',
-    moneyLead: '매일 밤 24:00, 그 순간의 사랑을 측정해 *하루 한 번* 정산한다.',
+    moneyTitle: '포르토 카로 은행\n이용 안내서',
+    moneyLead: '화폐는 사랑, 단위는 카로. 매일 밤 24:00, *하루 한 번* 정산한다.',
+    /* 입금부터 확정까지 */
+    steps: [
+      { when:'마음이 움직이면',   then:'임시 입금', text:'알림은 즉시, 잔고에는 아직' },
+      { when:'그날 안에 식으면',  then:'입금 취소', text:'식은 만큼 준 사람에게 반환' },
+      { when:'자정이 되면',       then:'정산 확정', text:'이후에는 식어도 반환 없음' },
+    ],
     phone: { title:'오늘 받은 사랑', from:'보낸 사람', note:'총액만 표시. 누구의 사랑인지 알 수 없음' },
     /* len은 막대 길이 (0~100) */
     worth: [
+      { name:'작은 감정',     text:'1~5카로',         len:2 },
       { name:'호감',          text:'하루 생활비',     len:7 },
       { name:'설렘',          text:'며칠 생활비',     len:18 },
       { name:'평범한 사랑',   text:'2주 생활비',      len:36 },
@@ -705,6 +722,9 @@ const TEXT = {
       { tilt:0,  when:'서로 비슷하면',  then:'소액 입금',  text:'둘 다 생계는 유지됨' },
     ],
     moneyNotes: [
+      ['송금', '사랑이 감지되면 은행이 확인을 요청함. 승인, 거절, 금액 입력 중 선택'],
+      ['진심 확인', '마음 없이 승인하면 송금 실패. 거절하면 상대에게 거절 알림'],
+      ['출금 알림', '마음이 흔들린 순간 바로 울림. 부인할 수는 있어도 숨길 수는 없음'],
       ['인정되는 사랑', '연인, 가족, 친구의 사랑 모두 포함'],
       ['결제', '은행 어플로만 가능. 현금과 물물교환 없음. 외부 돈은 무쓸모'],
       ['잔고 이동', '본인이 원할 때만 가능. 협박과 강탈 불가'],
@@ -739,8 +759,29 @@ const TEXT = {
     placeTitle: '조직과 장소',
     mapNote: '장소를 누르면 설명으로 이동',
     /* map은 미니맵(1600×1200) 위의 위치 [가로, 세로] */
+    /* 셰어하우스 단면. w는 칸 너비(한 층 합계 6), m은 휴대폰에서의 너비, me는 당신의 방 */
+    planTitle: '셰어하우스 구조',
+    plan: [
+      { floor:'옥상', kind:'roof', rooms:[
+        { w:4, m:3, name:'빨랫줄', text:'', line:true },
+        { w:2, m:3, name:'옥탑방', text:'창고. 몰래 통화하고 밀담을 나누는 곳' } ] },
+      { floor:'3층', rooms:[
+        { w:3, m:3, name:'도메니코의 방', text:'창문으로 현관과 거리를 감시' },
+        { w:3, m:3, name:'살바토레의 방', text:'당신의 방 바로 위. 텅 비고 깨끗함' } ] },
+      { floor:'2층', rooms:[
+        { w:1, m:6, name:'공용 욕실', text:'하나뿐. 아침마다 신경전' },
+        { w:2, m:3, name:'이아고의 방', text:'당신의 옆방. 옷과 술병이 가득' },
+        { w:3, m:3, name:'당신의 방', text:'비어 있던 방', me:true } ] },
+      { floor:'1층', rooms:[
+        { w:1, m:3, name:'현관', text:'문 앞에는 아무것도 심지 않은 화단' },
+        { w:2, m:3, name:'좁은 거실', text:'벽난로와 낡은 소파' },
+        { w:2, m:3, name:'주방 겸 식당', text:'' },
+        { w:1, m:3, name:'뒷문', text:'좁은 골목과 연결. 바스코가 물건을 두고 가는 곳' } ] },
+      { floor:'지하', kind:'base', rooms:[
+        { w:6, m:6, name:'잠긴 문', text:'무기와 장부 보관. 당신에게는 ‘보일러실’이라고 둘러댐' } ] },
+    ],
     places: [
-      { map:[640,520], img:'p_house',  name:'집',       tag:'세 보스와 당신의 셰어하우스', rows:['옆집과 벽을 맞댄 좁고 긴 3층 벽돌집. 계단은 삐걱대고, 벽은 얇고, 천장은 비가 샘', '나갈 수는 있음. 단, 혼자 나가면 바스코가 따라붙음', '이사는 거액의 위약금 탓에 불가'] },
+      { map:[640,520], img:'p_house',  name:'집',       tag:'세 보스와 당신의 셰어하우스', rows:['옆집과 벽을 맞댄 좁고 긴 3층 벽돌집. 낡아서 계단은 삐걱대고, 벽은 얇고, 천장은 비가 샘', '나갈 수는 있음. 단, 혼자 나가면 바스코가 따라붙음', '이사는 거액의 위약금 탓에 불가'] },
       { map:[900,640], img:'p_bank',   name:'금융회사', tag:'사채조직 · 도메니코',         rows:['겉은 합법 대출회사', '빌려준 잔고를 다 갚을 때까지 채무자의 정산금 대부분을 이자로 가져감. 사채 빚은 별도'] },
       { map:[930,350], img:'p_club',   name:'재즈클럽', tag:'이아고',                      rows:['겉은 고급 클럽. 공연과 연기로 사랑받는 기분을 판매', '뒷문과 지하는 부하들이 상시 대기하는 밀주·밀수품 거래처. 밀수조직과 계약해 조달하고, 배달은 바스코 담당'] },
       { map:[330,335], img:'p_ruin',   name:'폐성당',   tag:'청부조직 · 살바토레',         rows:['도시 외곽에 버려져 인적 없는 곳. 외부에는 숨겨진 본거지', '의뢰 접수, 무기 보관, 조직 회의가 이뤄짐'] },
@@ -896,7 +937,7 @@ document.querySelectorAll('img[data-i]').forEach(i => i.src = IMG[i.dataset.i]);
 $('hint').textContent = TEXT.hint;
 const titleRows = TEXT.title.split('\n'), last = esc(titleRows.pop());
 $('tTitle').innerHTML = titleRows.map(l => `<span>${esc(l)}</span>`).join(' ') + ` <span class="slash" data-t="${last}">${last}<i></i></span>`;
-$('tLine').textContent = TEXT.line; $('tBank').textContent = TEXT.bank + ' · 자정 정산'; $('tToast').textContent = TEXT.toast;
+$('tLine').textContent = TEXT.line; $('tBank').textContent = TEXT.bank + ' 이용 안내서'; $('tToast').textContent = TEXT.toast;
 const rich = t => esc(t).replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/~(.+?)~/g, '<del>$1</del>');
 const put = (id, t) => $(id).innerHTML = rich(t);
 [['tTag','tag'],['tHook','hook'],['tPhones','phones'],['tBrief','briefTitle'],['tRule','rule'],['tRuleNote','ruleNote'],['tMen','menTitle'],['tRiskNote','riskNote'],['tGoal','goal'],['tGoalOr','goalOr'],['tGoalText','goalText'],['tLastSmall','lastSmall'],['tLast','last']].forEach(([id, k]) => put(id, TEXT[k]));
@@ -966,6 +1007,7 @@ const W = TEXT.world, facts = r => r.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd
 $('wCity').innerHTML = facts(W.city); $('wNotes').innerHTML = facts(W.moneyNotes);
 $('wPhone').innerHTML = `<p class="ph"><b>${esc(TEXT.bank)}</b><span>24:00</span></p><h3>${esc(W.phone.title)}</h3><ul>${W.worth.map(w => `<li${w.len ? '' : ' class="nil"'}><b>${esc(w.name)}</b><span>${esc(w.text)}</span><i style="width:${w.len}%"></i></li>`).join('')}</ul><p class="from"><span>${esc(W.phone.from)}</span><s aria-label="알 수 없음"></s></p><small>${esc(W.phone.note)}</small>`;
 const HEART = (x, y, k, f) => `<path transform="translate(${x} ${y}) scale(${k})" fill="${f}" d="M0 12-13-1A7.6 7.6 0 0 1 0-9 7.6 7.6 0 0 1 13-1Z"/>`;
+$('wSteps').innerHTML = W.steps.map(s => `<article><p>${esc(s.when)}</p><h3>${esc(s.then)}</h3><small>${esc(s.text)}</small></article>`).join('');
 $('wScales').innerHTML = W.scales.map(s => { const d = s.tilt * 11, pan = (x, y, k, f, t) => `<path d="M${x} ${y} ${x - 24} ${y + 40}H${x + 24}Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M${x - 28} ${y + 40}H${x + 28}Q${x + 20} ${y + 54} ${x} ${y + 54}T${x - 28} ${y + 40}Z" fill="#a9a9a4"/>${HEART(x, y + 40 - 12 * k, k, f)}<text x="${x}" y="${y + 74}" text-anchor="middle" style="fill:${f}">${t}</text>`;
   const big = 1.25, small = .6, l = s.tilt < 0 ? big : s.tilt ? small : .9, r = s.tilt > 0 ? big : s.tilt ? small : .9;
   return `<article><svg viewBox="0 0 220 130" role="img" aria-label="${esc(s.when)}"><path d="M110 14V116M84 118H136" stroke="currentColor" stroke-width="4"/><path d="M42 ${28 - d}L178 ${28 + d}" stroke="currentColor" stroke-width="4"/><circle cx="110" cy="28" r="6" fill="currentColor"/>${pan(42, 28 - d, l, '#c8102e', '받은 사랑')}${pan(178, 28 + d, r, '#111111', '준 사랑')}</svg><p>${esc(s.when)}</p><h3>${esc(s.then)}</h3><small>${esc(s.text)}</small></article>`; }).join('');
@@ -1013,6 +1055,7 @@ $('who').onclick = e => {
   if ('top' in b.dataset) { b.nextElementSibling.hidden = false; b.remove(); }
   else 'x' in b.dataset ? $('who').close() : person(+b.dataset.n);
 };
+$('wSpots').insertAdjacentHTML('beforeend', `<section class="plan"><h3>${esc(W.planTitle)}</h3><div class="hs">${W.plan.map(f => `<div class="fl ${f.kind || ''}"><b>${esc(f.floor)}</b><div>${f.rooms.map(r => `<p class="${r.me ? 'me' : ''}" style="--c:${r.w};--m:${r.m}"><strong>${esc(r.name)}</strong>${r.line ? '<svg viewBox="0 0 400 70" aria-hidden="true"><path d="M4 4V70M396 4V70M4 12Q200 34 396 12" fill="none" stroke="#b9b8b2" stroke-width="2"/><path d="M70 18l48 4-3 38-42-3zM150 23h52v32h-52zM262 22l40-3 4 44-41 2z" fill="#d9d8d2"/><path d="M222 23l22-1 1 26-22 1z" fill="#c8102e"/></svg>' : ''}${r.text ? `<span>${esc(r.text)}</span>` : ''}</p>`).join('')}</div></div>`).join('')}</div></section>`);
 
 /* ── 네임카드 ── */
 {
